@@ -1,3 +1,4 @@
+import { makeThemedScene } from '../utils';
 /*
 SCENE 14: Feed Forward Networks
 DURATION: ~60s
@@ -18,7 +19,7 @@ import { makeScene2D, Circle, Rect, Line, Txt, Layout, Latex } from '@motion-can
 import { all, delay, sequence, createRef, useDuration, easeInOutCubic, waitFor } from '@motion-canvas/core';
 import { Colors, TextStyles } from '../styles';
 
-export default makeScene2D(function* (view) {
+export default makeThemedScene(function* (view) {
     const ffnBox = createRef<Rect>();
     const words = ["The", "Cat", "Ate"];
     const wordBoxes: Rect[] = [];
@@ -134,4 +135,5 @@ export default makeScene2D(function* (view) {
 
     yield* waitFor(2);
 });
+
 

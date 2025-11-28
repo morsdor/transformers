@@ -1,3 +1,4 @@
+import { makeThemedScene } from '../utils';
 /*
 SCENE 2: The Information Bottleneck
 DURATION: ~60s
@@ -20,7 +21,7 @@ import { makeScene2D, Circle, Rect, Line, Txt, Layout, Latex } from '@motion-can
 import { all, delay, sequence, createRef, useDuration, easeInOutCubic, waitFor } from '@motion-canvas/core';
 import { Colors, TextStyles } from '../styles';
 
-export default makeScene2D(function* (view) {
+export default makeThemedScene(function* (view) {
     const encoder = createRef<Rect>();
     const decoder = createRef<Rect>();
     const contextVector = createRef<Circle>();
@@ -143,4 +144,5 @@ export default makeScene2D(function* (view) {
 
     yield* waitFor(2);
 });
+
 

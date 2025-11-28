@@ -1,7 +1,8 @@
+import { makeThemedScene } from '../utils';
 import {Circle, makeScene2D} from '@motion-canvas/2d';
 import {createRef} from '@motion-canvas/core';
 
-export default makeScene2D(function* (view) {
+export default makeThemedScene(function* (view) {
   // Create your animations here
 
   const circle = createRef<Circle>();
@@ -10,4 +11,5 @@ export default makeScene2D(function* (view) {
 
   yield* circle().scale(2, 2).to(1, 2);
 });
+
 

@@ -1,3 +1,4 @@
+import { makeThemedScene } from '../utils';
 /*
 SCENE 11: Multi-Head Attention
 DURATION: ~60s
@@ -19,7 +20,7 @@ import { makeScene2D, Circle, Rect, Line, Txt, Layout, Latex } from '@motion-can
 import { all, delay, sequence, createRef, useDuration, easeInOutCubic, waitFor } from '@motion-canvas/core';
 import { Colors, TextStyles } from '../styles';
 
-export default makeScene2D(function* (view) {
+export default makeThemedScene(function* (view) {
     const headContainer = createRef<Layout>();
     const heads: Rect[] = [];
     const beams: Line[] = [];
@@ -190,4 +191,5 @@ export default makeScene2D(function* (view) {
 
     yield* waitFor(2);
 });
+
 

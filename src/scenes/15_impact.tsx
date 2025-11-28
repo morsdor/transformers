@@ -1,3 +1,4 @@
+import { makeThemedScene } from '../utils';
 /*
 SCENE 15: Parallelization & Impact
 DURATION: ~60s
@@ -18,7 +19,7 @@ import { makeScene2D, Circle, Rect, Line, Txt, Layout, Latex, Icon } from '@moti
 import { all, delay, sequence, createRef, useDuration, easeInOutCubic, waitFor } from '@motion-canvas/core';
 import { Colors, TextStyles } from '../styles';
 
-export default makeScene2D(function* (view) {
+export default makeThemedScene(function* (view) {
     const rnnGroup = createRef<Layout>();
     const transformerGroup = createRef<Layout>();
     const appIcons = createRef<Layout>();
@@ -122,4 +123,5 @@ export default makeScene2D(function* (view) {
 
     yield* waitFor(3);
 });
+
 

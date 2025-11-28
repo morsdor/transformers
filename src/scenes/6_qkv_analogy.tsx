@@ -1,3 +1,4 @@
+import { makeThemedScene } from '../utils';
 /*
 SCENE 6: Queries, Keys, and Values
 DURATION: ~60s
@@ -21,7 +22,7 @@ import { makeScene2D, Circle, Rect, Line, Txt, Layout, Latex } from '@motion-can
 import { all, delay, sequence, createRef, useDuration, easeInOutCubic, waitFor } from '@motion-canvas/core';
 import { Colors, TextStyles } from '../styles';
 
-export default makeScene2D(function* (view) {
+export default makeThemedScene(function* (view) {
     const word = createRef<Txt>();
     const qVec = createRef<Rect>();
     const kVec = createRef<Rect>();
@@ -203,4 +204,5 @@ export default makeScene2D(function* (view) {
 
     yield* waitFor(2);
 });
+
 

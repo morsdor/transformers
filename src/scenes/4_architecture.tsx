@@ -1,3 +1,4 @@
+import { makeThemedScene } from '../utils';
 /*
 SCENE 4: High-level Architecture
 DURATION: ~60s
@@ -21,7 +22,7 @@ import { makeScene2D, Circle, Rect, Line, Txt, Layout, Latex } from '@motion-can
 import { all, delay, sequence, createRef, useDuration, easeInOutCubic, waitFor } from '@motion-canvas/core';
 import { Colors, TextStyles } from '../styles';
 
-export default makeScene2D(function* (view) {
+export default makeThemedScene(function* (view) {
     const encoderStack = createRef<Rect>();
     const decoderStack = createRef<Rect>();
     const title = createRef<Txt>();
@@ -216,4 +217,5 @@ export default makeScene2D(function* (view) {
 
     yield* waitFor(2);
 });
+
 

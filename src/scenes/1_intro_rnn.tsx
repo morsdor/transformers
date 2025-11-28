@@ -1,3 +1,4 @@
+import { makeThemedScene } from '../utils';
 /*
 SCENE 1: Intro & RNN Limitations
 DURATION: ~60s
@@ -22,7 +23,7 @@ import { makeScene2D, Circle, Rect, Line, Txt, Layout, Latex } from '@motion-can
 import { all, sequence, createRef, useDuration, easeInOutCubic, waitFor } from '@motion-canvas/core';
 import { Colors, TextStyles } from '../styles';
 
-export default makeScene2D(function* (view) {
+export default makeThemedScene(function* (view) {
     const rnnBox = createRef<Rect>();
     const hiddenState = createRef<Circle>();
     const inputLabel = createRef<Txt>();
@@ -188,4 +189,5 @@ export default makeScene2D(function* (view) {
 
     yield* waitFor(2);
 });
+
 

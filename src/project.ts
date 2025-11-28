@@ -16,6 +16,8 @@ import addNorm from './scenes/13_add_norm?scene';
 import ffn from './scenes/14_ffn?scene';
 import impact from './scenes/15_impact?scene';
 
+import { Colors } from './styles';
+
 export default makeProject({
   scenes: [introRnn, bottleneck, attentionConcept, architecture, embeddings, qkvAnalogy, dotProduct, scaling, weightedSum, matrix, multiHead, maskedAttention, addNorm, ffn, impact],
 });
