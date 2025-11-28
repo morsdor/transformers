@@ -10,3 +10,4 @@ export default makeScene2D(function* (view) {
 
   yield* circle().scale(2, 2).to(1, 2);
 });
+
